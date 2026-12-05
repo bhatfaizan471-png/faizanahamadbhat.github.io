@@ -1,7 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import {
   ArrowUpRight,
-  Bot,
   CheckCircle2,
   ExternalLink,
   FolderGit2,
@@ -13,7 +12,7 @@ import { PORTFOLIO_DATA, ProjectItem } from '../data/portfolioData';
 import { Reveal } from './Reveal';
 
 export const ProjectsSection: React.FC = () => {
-  const { projects, currentlyBuilding } = PORTFOLIO_DATA;
+  const { projects } = PORTFOLIO_DATA;
   const [activeProject, setActiveProject] = useState<ProjectItem | null>(null);
 
   useEffect(() => {
@@ -196,88 +195,6 @@ export const ProjectsSection: React.FC = () => {
               </Reveal>
             );
           })}
-        </div>
-
-        {/* Featured AI Project Banner Card */}
-        <div className="mt-12">
-          <Reveal delayMs={100}>
-            <article className="rounded-2xl bg-gradient-to-r from-[#101010] via-[#1a1917] to-[#121212] text-white p-7 sm:p-9 border border-white/10 shadow-[0_16px_44px_rgba(0,0,0,0.18)]">
-              <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-8">
-                <div className="space-y-3 max-w-2xl">
-                  <div className="flex items-center gap-2">
-                    <span className="inline-flex items-center gap-1.5 rounded-full bg-[#EAAE0F]/20 text-[#EAAE0F] border border-[#EAAE0F]/30 px-3 py-1 text-[11px] font-bold uppercase tracking-wider">
-                      <Bot className="w-3.5 h-3.5" />
-                      <span>{currentlyBuilding.badgeLabel || 'Featured AI Project'}</span>
-                    </span>
-                    <span className="text-xs font-medium text-white/50">
-                      {currentlyBuilding.status}
-                    </span>
-                  </div>
-
-                  <h3 className="font-serif text-2xl sm:text-3xl font-bold text-white">
-                    {currentlyBuilding.title}
-                  </h3>
-
-                  <p className="text-sm sm:text-base leading-relaxed text-white/75">
-                    {currentlyBuilding.description}
-                  </p>
-
-                  <div className="flex flex-wrap gap-2 pt-2">
-                    {currentlyBuilding.technologies.map((t) => (
-                      <span
-                        key={t}
-                        className="rounded-full bg-white/10 border border-white/15 px-3 py-1 text-xs font-semibold text-white/90"
-                      >
-                        {t}
-                      </span>
-                    ))}
-                  </div>
-                </div>
-
-                <div className="lg:border-l lg:border-white/10 lg:pl-8 flex flex-col justify-between space-y-5 lg:max-w-md xl:max-w-lg">
-                  <div className="space-y-2.5">
-                    <p className="text-[10px] font-semibold tracking-[0.2em] uppercase text-white/50">
-                      Key Highlights:
-                    </p>
-                    {currentlyBuilding.highlights.map((h, i) => (
-                      <div key={i} className="flex items-start gap-2 text-xs leading-relaxed text-white/80">
-                        <CheckCircle2 className="w-3.5 h-3.5 text-[#EAAE0F] shrink-0 mt-0.5" />
-                        <span>{h}</span>
-                      </div>
-                    ))}
-                  </div>
-
-                  <div className="flex flex-wrap items-center gap-4 pt-1">
-                    {currentlyBuilding.liveDemoUrl && (
-                      <a
-                        href={currentlyBuilding.liveDemoUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        aria-label={`Open live demo for ${currentlyBuilding.title}`}
-                        className="inline-flex items-center gap-1.5 text-xs font-bold tracking-[0.12em] uppercase text-[#EAAE0F] hover:text-white transition-colors"
-                      >
-                        <span>Live Demo</span>
-                        <ExternalLink className="w-3.5 h-3.5" />
-                      </a>
-                    )}
-                    {currentlyBuilding.githubUrl && (
-                      <a
-                        href={currentlyBuilding.githubUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        aria-label={`Open GitHub repository for ${currentlyBuilding.title}`}
-                        className="inline-flex items-center gap-1.5 text-xs font-bold tracking-[0.12em] uppercase text-white/80 hover:text-[#EAAE0F] transition-colors"
-                      >
-                        <Github className="w-3.5 h-3.5" />
-                        <span>GitHub</span>
-                        <ExternalLink className="w-3 h-3" />
-                      </a>
-                    )}
-                  </div>
-                </div>
-              </div>
-            </article>
-          </Reveal>
         </div>
       </div>
 
