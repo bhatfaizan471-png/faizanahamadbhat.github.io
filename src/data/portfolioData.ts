@@ -324,6 +324,32 @@ export const PORTFOLIO_DATA = {
       liveDemoUrl: 'https://riwaaj-ledger.vercel.app/',
       githubUrl: 'https://github.com/bhatfaizan471-png/RiwaajLedger',
     },
+    {
+      id: 'qalbi-smart-catalogue',
+      index: '05',
+      title: 'QALBI – Smart Catalogue for Artisans',
+      category: 'Smart Digital Catalogue · Collab: Manik Sharma',
+      description:
+        'QALBI is a Smart Catalogue web application designed to help local and marginalized artisans showcase their handmade products online with professionally enhanced product images.',
+      technologies: [
+        'Python',
+        'Streamlit',
+        'OpenCV',
+        'Pillow (PIL)',
+        'Firebase Cloud Firestore',
+        'Cloudinary',
+      ],
+      highlights: [
+        'Upload raw product photographs from a mobile phone or computer.',
+        'Improve product image lighting and quality.',
+        'Remove unwanted backgrounds and place products on clean studio-style surfaces such as wood, marble, and linen.',
+        'Generate ready-to-share promotional product cards.',
+        'Publish products in an online digital catalogue.',
+        'Developed in collaboration with Manik Sharma.',
+      ],
+      liveDemoUrl: 'https://ai-smart-catalogue.streamlit.app',
+      githubUrl: 'https://github.com/bhatfaizan471-png/AI-Smart-Catalogue',
+    },
   ] as ProjectItem[],
   currentlyBuilding: {
     id: 'personal-chatbot',
