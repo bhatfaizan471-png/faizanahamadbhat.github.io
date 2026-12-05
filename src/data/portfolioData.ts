@@ -352,18 +352,31 @@ export const PORTFOLIO_DATA = {
     },
   ] as ProjectItem[],
   currentlyBuilding: {
-    id: 'personal-chatbot',
-    title: 'Personal AI Chatbot',
-    category: 'Conversational AI · Active Development',
+    id: 'genai-assistant',
+    badgeLabel: 'Featured AI Project',
+    title: 'GENAI — Multi-Provider AI Chat Assistant',
+    category: 'Conversational AI · Deployed',
     description:
-      'Currently building an intelligent personal AI chatbot focused on conversational AI, prompt orchestration, and practical agent workflows.',
-    technologies: ['Python', 'Grok API', 'LangChain', 'Streamlit'],
-    status: 'In Progress',
-    highlights: [
-      'Integrating Grok API and LangChain for multi-turn conversational memory.',
-      'Designing contextual prompt chains tailored for student and productivity assistance.',
-      'Active development prototype with planned public release.',
+      'Built and deployed a responsive, ChatGPT-style multi-provider AI assistant powered by LangChain and Streamlit. Supports real-time token streaming, multi-chat session history, persona presets, code/text file attachments, reasoning display, and Markdown/JSON conversation export.',
+    technologies: [
+      'Python',
+      'Streamlit',
+      'LangChain',
+      'Groq',
+      'Gemini',
+      'OpenAI',
+      'Anthropic',
+      'Streaming',
+      'AppTest',
     ],
+    status: 'Deployed',
+    highlights: [
+      'Designed a modular LLM service layer supporting Groq, Google Gemini, OpenAI, and Anthropic with unified streaming, token/latency tracking, and secret management.',
+      'Built an interactive, mobile-responsive ChatGPT-inspired UI with sidebar conversation switching, starter prompt chips, response regeneration, and custom theming.',
+      'Added automated unit and headless Streamlit AppTest coverage and deployed globally on Streamlit Community Cloud.',
+    ],
+    liveDemoUrl: 'https://faizan-genai-assistant.streamlit.app/',
+    githubUrl: 'https://github.com/bhatfaizan471-png/GENAI',
   },
   services: [
     {
