@@ -72,7 +72,7 @@ export const PORTFOLIO_DATA = {
       label: 'B.E. CSE (AI & ML) CGPA',
     },
     {
-      value: '100+',
+      value: '60+',
       suffix: '',
       label: 'LeetCode problems solved',
     },
@@ -118,7 +118,7 @@ export const PORTFOLIO_DATA = {
     context: 'Academic Projects & Practical Builds',
     bullets: [
       'Awarded Prize Winner in college competition for developing the NCET Admission Assistant NLP chatbot.',
-      'Active algorithmic problem solver with 100+ problems solved on LeetCode across arrays, DP, recursion, and SQL.',
+      'Active algorithmic problem solver with 60+ problems solved on LeetCode across arrays, DP, recursion, and SQL.',
       'Developed database-driven web systems including Riwaaj Ledger, recursive puzzle engines, and Streamlit prototypes.',
     ],
   },
@@ -174,7 +174,7 @@ export const PORTFOLIO_DATA = {
       label: 'Problem Solving & CS',
       items: [
         'Data Structures & Algorithms',
-        'LeetCode (100+ Solved)',
+        'LeetCode (60+ Solved)',
         'Recursion & Backtracking',
         'Algorithmic Thinking',
         'CodeChef 500 Difficulty',
@@ -298,10 +298,10 @@ export const PORTFOLIO_DATA = {
       title: 'LeetCode Problem Solving',
       category: 'DSA Journey & Practice',
       description:
-        'Consistent practice track across arrays, dynamic programming, recursion, binary search, and SQL with 100+ problems solved and real-time profile integration.',
+        'Consistent practice track across arrays, dynamic programming, recursion, binary search, and SQL with 60+ problems solved and real-time profile integration.',
       technologies: ['DSA', 'SQL', 'Java', 'Python', 'LeetCode API'],
       highlights: [
-        '100+ solved challenges across algorithms and database problem sets.',
+        '60+ solved challenges across algorithms and database problem sets.',
         'Deep focus on time complexity analysis and memory optimization.',
         'Connected to live LeetCode stats API displaying verified problem count.',
       ],

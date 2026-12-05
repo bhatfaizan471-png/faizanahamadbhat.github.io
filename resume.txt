@@ -12,7 +12,7 @@ Programming: Python, Java, C, C++
 AI/ML: AI/ML fundamentals, NLP, Generative AI
 Database: MySQL, MongoDB, SQL
 Tools: Git, GitHub, Ubuntu
-Problem Solving: 100+ LeetCode problems
+Problem Solving: 60+ LeetCode problems
 
 Completed Projects
 - NCET Admission Assistant - Python, NLP, AI; live demo and GitHub links are available on the portfolio.

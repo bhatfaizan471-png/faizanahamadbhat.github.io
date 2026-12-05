@@ -4,7 +4,7 @@ import { PORTFOLIO_DATA } from '../data/portfolioData';
 
 export const Hero: React.FC = () => {
   const { personal, heroQuote, glanceMetrics } = PORTFOLIO_DATA;
-  const [leetcodeCount, setLeetcodeCount] = useState<string>('100+');
+  const [leetcodeCount, setLeetcodeCount] = useState<string>('60+');
 
   useEffect(() => {
     // Dynamic LeetCode stats fetcher with graceful fallback
@@ -17,11 +17,11 @@ export const Hero: React.FC = () => {
           const data = await res.json();
           if (data && typeof data.totalSolved === 'number' && data.totalSolved > 0) {
             const solved = data.totalSolved;
-            setLeetcodeCount(solved >= 100 ? `${solved}+` : '100+');
+            setLeetcodeCount(solved >= 60 ? `${solved}+` : '60+');
           }
         }
       } catch {
-        // Keeps verified 100+ fallback
+        // Keeps verified 60+ fallback
       }
     };
     fetchLeetCode();
